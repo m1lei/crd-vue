@@ -1,5 +1,7 @@
 # twovueproject
 
+Базовый CRD функционал
+
 ## Project setup
 ```
 npm install
